@@ -36,10 +36,17 @@ All projects use fictional sample data and include automated tests.
 
 ## Certifications and learning
 
-- Microsoft 365 Fundamentals
-- Google Project Management Certificate
-- Google Data Analytics Certificate
-- AI Cybersecurity and Governance, Columbia University (in progress)
+**Earned**
+- Microsoft 365 Certified: Fundamentals
+- Google Project Management Professional Certificate
+- Google Data Analytics Professional Certificate
 - Medical Billing and Coding Certificate, Santiago Canyon College (HIPAA, healthcare records)
 - Stanford Code in Place (Python)
+
+**In progress**
+- Google Associate Cloud Engineer
+- Google Workspace Administrator
+- AI Cybersecurity and Governance, Columbia University
+
+**Education**
 - BA, Journalism, Kent State University
