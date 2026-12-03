@@ -37,7 +37,7 @@ All projects use fictional sample data and include automated tests.
 ## Certifications and learning
 
 **Earned**
-- Microsoft 365 Certified: Fundamentals
+- [Microsoft 365 Certified: Fundamentals](https://www.credly.com/badges/2a3db62e-0d31-495b-a14b-5b9531084aa6/public_url) (verified on Credly)
 - Google Project Management Professional Certificate
 - Google Data Analytics Professional Certificate
 - Medical Billing and Coding Certificate, Santiago Canyon College (HIPAA, healthcare records)
