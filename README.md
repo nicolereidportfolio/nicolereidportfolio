@@ -42,6 +42,7 @@ All projects use fictional sample data and include automated tests.
 - Google Data Analytics Professional Certificate
 - [Notion Academy: Essentials](https://verify.skilljar.com/c/4g93tqewuspd)
 - [Notion Academy: Workflows](https://verify.skilljar.com/c/o37rsjhsee45)
+- [Notion Academy: Advanced](https://verify.skilljar.com/c/j8ezw68ep829)
 - Medical Billing and Coding Certificate, Santiago Canyon College (HIPAA, healthcare records)
 - Stanford Code in Place (Python)
 
