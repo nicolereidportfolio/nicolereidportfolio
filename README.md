@@ -43,6 +43,7 @@ All projects use fictional sample data and include automated tests.
 - [Notion Academy: Essentials](https://verify.skilljar.com/c/4g93tqewuspd)
 - [Notion Academy: Workflows](https://verify.skilljar.com/c/o37rsjhsee45)
 - [Notion Academy: Advanced](https://verify.skilljar.com/c/j8ezw68ep829)
+- [Notion Academy: Notion AI](https://verify.skilljar.com/c/9w9jdoxd8ntb)
 - [ClickUp Novice Certificate of Completion](https://verify.skilljar.com/c/dg9bb78ad3tz) (2026)
 - Medical Billing and Coding Certificate, Santiago Canyon College (HIPAA, healthcare records)
 - Stanford Code in Place (Python)
