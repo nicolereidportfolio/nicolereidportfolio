@@ -16,8 +16,12 @@ I've spent 10+ years keeping systems and people running for client companies in 
 | [**access-audit-toolkit**](https://github.com/nicolereidportfolio/access-audit-toolkit) | Python: monthly least-privilege review comparing HR, Entra ID and Okta. Flags terminated users still enabled, admins without MFA, orphaned and stale accounts. |
 | [**helpdesk-ticket-analyzer**](https://github.com/nicolereidportfolio/helpdesk-ticket-analyzer) | Python: turns a ticket export into a service review covering SLA by priority, first-contact resolution, repeat issues and knowledge-base gaps. |
 | [**it-runbooks**](https://github.com/nicolereidportfolio/it-runbooks) | SOPs for offboarding, Autopilot and Jamf enrollment, major incidents and access reviews, plus a blameless RCA template. |
+| [**m365-offboarding-automation**](https://github.com/nicolereidportfolio/m365-offboarding-automation) | PowerShell + Microsoft Graph and Exchange Online: offboarding in the right order (block sign-in, revoke sessions, preserve the mailbox, remove groups and roles, retire devices). Restartable and audit logged. |
+| [**payroll-precheck**](https://github.com/nicolereidportfolio/payroll-precheck) | Python: catches payroll errors before submission, including duplicate lines, daylight saving hour errors, missing California daily overtime, and direct deposit changes. Based on the pre-checks I ran before every pay deadline. |
+| [**medical-claims-checker**](https://github.com/nicolereidportfolio/medical-claims-checker) | Python: scrubs CMS-1500 style claims for invalid NPIs, bad ICD-10-CM and CPT/HCPCS codes, diagnosis pointer errors and timely filing risk. Brings together my billing and coding certificate and IT background. |
+| [**invoice-sla-reconciler**](https://github.com/nicolereidportfolio/invoice-sla-reconciler) | Python: checks vendor invoices against contract rates and real usage, finds unapplied SLA credits, and drafts a dispute summary for each vendor. |
 
-All projects use fictional sample data and include automated tests.
+All projects use fictional sample data, and the code projects include automated tests.
 
 ## Results I've delivered
 
