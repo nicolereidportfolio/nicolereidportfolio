@@ -4,7 +4,7 @@
 
 I've spent 10+ years keeping systems and people running for client companies in healthcare, pharma, automotive and retail. I've managed a 24/7 helpdesk team of 8–12, supported about 2,000 endpoints across client companies, administered Entra ID, Intune, Okta and Jamf, and built automations that took repetitive work off my team's plate. I care about clear documentation, clean access, and users who never have to call twice.
 
-📍 Los Angeles area · open to remote · [LinkedIn](https://www.linkedin.com/in/nicolereidit) · nicolereidit@gmail.com
+📍 Los Angeles area · open to local and remote · [LinkedIn](https://www.linkedin.com/in/nicolereidit) · nicolereidit@gmail.com
 
 ---
 
