@@ -42,6 +42,7 @@ All projects use fictional sample data, and the code projects include automated 
 
 **Earned**
 - [Microsoft 365 Certified: Fundamentals](https://www.credly.com/badges/2a3db62e-0d31-495b-a14b-5b9531084aa6/public_url) (verified on Credly)
+- [Airtable Admin Certification](https://verify.skilljar.com/c/f393azef3ers) (2026, valid through Jan 2029)
 - Google Project Management Professional Certificate
 - Google Data Analytics Professional Certificate
 - [Notion Academy: Essentials](https://verify.skilljar.com/c/4g93tqewuspd)
