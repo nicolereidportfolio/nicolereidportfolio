@@ -10,6 +10,8 @@ I've spent 10+ years keeping systems and people running for client companies in 
 
 ## Featured projects
 
+I'm currently working on solving the PingMyNetwork Daily Advent Challenge! You can see my profile & progress here (https://pingmynetwork.com/profile/nicolereidit).
+
 | Project | What it shows |
 |---|---|
 | [**m365-onboarding-automation**](https://github.com/nicolereidportfolio/m365-onboarding-automation) | PowerShell + Microsoft Graph: HR form to a ready Entra ID account with groups, licenses and manager. Recreates an automation I built that saved my team about 3 hours a day across 18+ client companies. |
